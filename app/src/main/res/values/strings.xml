@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_label">C2C App</string>
+    <string name="add">Add</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="saved_only">Only %1$s</string>
+    <string name="add_title">New %1$s</string>
+    <string name="name_hint">Name, 1 to 40 characters</string>
+    <string name="blurb_hint">Blurb, up to 140 characters (it may be empty)</string>
+    <string name="number_hint">A whole number from 0 to 99</string>
+    <string name="category">Category</string>
+    <string name="number_line">%1$d %2$s</string>
+    <string name="coming_s05">Coming in session 5.</string>
+    <string name="try_again">Try again</string>
+    <string name="load_error">S15 step 2: your couldn\'t load sentence goes here.</string>
+    <string name="empty_saved">S15 step 1: your sentence for an empty saved list goes here.</string>
+    <string name="empty_all">No %1$s yet. Tap Add to make one.</string>
+    <string name="empty_search">No matches</string>
+    <string name="search_hint">Search by name</string>
+    <string name="delete">Delete</string>
+    <string name="delete_question">Delete this %1$s?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="break_read">Break the next read (dev)</string>
+</resources>

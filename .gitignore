@@ -1,0 +1,14 @@
+# Build output and local settings never go in the product.
+build/
+.gradle/
+.kotlin/
+local.properties
+.idea/*
+!.idea/runConfigurations/
+*.iml
+*.jks
+*.keystore
+google-services.json
+.env
+.DS_Store
+captures/

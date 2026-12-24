@@ -1,0 +1,171 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Mitosis",
+      "blurb": "How one cell becomes two.",
+      "category": "Science",
+      "number": 2
+    },
+    {
+      "id": 2,
+      "name": "Photosynthesis",
+      "blurb": "Plants turn light, water and air into sugar.",
+      "category": "Science",
+      "number": 4
+    },
+    {
+      "id": 3,
+      "name": "Newton's first law",
+      "blurb": "Things keep doing what they're doing unless a force acts.",
+      "category": "Science",
+      "number": 1
+    },
+    {
+      "id": 4,
+      "name": "Covalent bond",
+      "blurb": "Two atoms share a pair of electrons.",
+      "category": "Science",
+      "number": 3
+    },
+    {
+      "id": 5,
+      "name": "Ecosystem",
+      "blurb": "Living things and their surroundings, working together.",
+      "category": "Science",
+      "number": 0
+    },
+    {
+      "id": 6,
+      "name": "Magna Carta",
+      "blurb": "A 1215 charter that limited a king's power.",
+      "category": "History",
+      "number": 5
+    },
+    {
+      "id": 7,
+      "name": "Silk Road",
+      "blurb": "Trade routes that linked China and the Mediterranean.",
+      "category": "History",
+      "number": 2
+    },
+    {
+      "id": 8,
+      "name": "Industrial Revolution",
+      "blurb": "Factories and machines changed how goods were made.",
+      "category": "History",
+      "number": 3
+    },
+    {
+      "id": 9,
+      "name": "Renaissance",
+      "blurb": "A rebirth of art and learning in Europe.",
+      "category": "History",
+      "number": 1
+    },
+    {
+      "id": 10,
+      "name": "Cold War",
+      "blurb": "A long standoff between two powers without direct war.",
+      "category": "History",
+      "number": 6
+    },
+    {
+      "id": 11,
+      "name": "Slope",
+      "blurb": "Rise over run.",
+      "category": "Math",
+      "number": 7
+    },
+    {
+      "id": 12,
+      "name": "Prime number",
+      "blurb": "Only divisible by 1 and itself.",
+      "category": "Math",
+      "number": 2
+    },
+    {
+      "id": 13,
+      "name": "Pythagorean theorem",
+      "blurb": "a squared plus b squared equals c squared.",
+      "category": "Math",
+      "number": 4
+    },
+    {
+      "id": 14,
+      "name": "Quadratic formula",
+      "blurb": "Solves ax squared plus bx plus c equals zero.",
+      "category": "Math",
+      "number": 8
+    },
+    {
+      "id": 15,
+      "name": "Median",
+      "blurb": "The middle value of a sorted list.",
+      "category": "Math",
+      "number": 1
+    },
+    {
+      "id": 16,
+      "name": "Subjunctive",
+      "blurb": "A verb mood for wishes and what might be.",
+      "category": "Language",
+      "number": 9
+    },
+    {
+      "id": 17,
+      "name": "Metaphor",
+      "blurb": "Saying one thing is another to make a point.",
+      "category": "Language",
+      "number": 2
+    },
+    {
+      "id": 18,
+      "name": "Preterite",
+      "blurb": "A past tense for finished actions.",
+      "category": "Language",
+      "number": 5
+    },
+    {
+      "id": 19,
+      "name": "Cognate",
+      "blurb": "A word that looks and means alike in two languages.",
+      "category": "Language",
+      "number": 3
+    },
+    {
+      "id": 20,
+      "name": "The long chain of events that started it",
+      "blurb": "A sentence written to fill the blurb right up to its limit, so you can see how the row and the detail screen display the longest text whole.",
+      "category": "History",
+      "number": 12
+    },
+    {
+      "id": 21,
+      "name": "Osmosis",
+      "category": "Science",
+      "number": 4
+    },
+    {
+      "id": 22,
+      "name": "Zero exponent",
+      "blurb": "Any nonzero number to the power 0 is 1.",
+      "category": "Math",
+      "number": 0
+    },
+    {
+      "id": 23,
+      "name": "Irregular verbs",
+      "blurb": "Verbs that don't follow the usual pattern.",
+      "category": "Language",
+      "number": 99
+    },
+    {
+      "id": 24,
+      "name": "Señor Ortiz's ñ list",
+      "blurb": "Words from a made up teacher's list that use the letter ñ.",
+      "category": "Language",
+      "number": 6
+    }
+  ]
+}

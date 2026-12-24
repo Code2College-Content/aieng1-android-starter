@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Sample record",
+      "blurb": "Your option's records replace this one.",
+      "category": "One",
+      "number": 1
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "letter": "sample",
+  "name": "My App",
+  "tagline": "A sample tagline. Pick an option in session 2.",
+  "one": "item",
+  "many": "items",
+  "saved_list": "saved list",
+  "my_saved_list": "my saved list",
+  "your_saved_list": "your saved list",
+  "number_label": "points",
+  "number_label_one": "point",
+  "categories": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+  ],
+  "accent": "#455A64",
+  "surface": "#F5F5F5",
+  "option_name": "No option yet",
+  "pitch": "",
+  "user": "",
+  "source": "Written for this course."
+}

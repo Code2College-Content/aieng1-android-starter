@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.C2C" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">#455A64</item>
+        <item name="colorPrimaryVariant">#37474F</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+</resources>

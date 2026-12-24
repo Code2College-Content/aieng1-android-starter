@@ -1,0 +1,24 @@
+{
+  "letter": "c",
+  "name": "Local Guide",
+  "tagline": "Where to eat, study and hang out in Elmwick.",
+  "one": "spot",
+  "many": "spots",
+  "saved_list": "my list",
+  "my_saved_list": "my list",
+  "your_saved_list": "your list",
+  "number_label": "minutes away",
+  "number_label_one": "minute away",
+  "categories": [
+    "Food",
+    "Outdoors",
+    "Study",
+    "Fun"
+  ],
+  "accent": "#A3471B",
+  "surface": "#FCF6F2",
+  "option_name": "Local Guide",
+  "pitch": "A pocket guide to a made up town: where to eat, study and hang out, with your own short list.",
+  "user": "Someone new in town",
+  "source": "Written for this course. Every name, club, place and event is made up."
+}

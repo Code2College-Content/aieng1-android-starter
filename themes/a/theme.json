@@ -1,0 +1,24 @@
+{
+  "letter": "a",
+  "name": "Study Deck",
+  "tagline": "The terms I keep missing, in one deck.",
+  "one": "card",
+  "many": "cards",
+  "saved_list": "review pile",
+  "my_saved_list": "my review pile",
+  "your_saved_list": "your review pile",
+  "number_label": "times missed",
+  "number_label_one": "time missed",
+  "categories": [
+    "Science",
+    "History",
+    "Math",
+    "Language"
+  ],
+  "accent": "#2E5AAC",
+  "surface": "#F4F7FC",
+  "option_name": "Study Deck",
+  "pitch": "Keep the terms you keep missing in one deck and pull the hard ones into a review pile.",
+  "user": "A student studying for a class",
+  "source": "Written for this course. Every name, club, place and event is made up."
+}

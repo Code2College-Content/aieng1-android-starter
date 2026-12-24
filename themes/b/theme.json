@@ -1,0 +1,24 @@
+{
+  "letter": "b",
+  "name": "Club Hub",
+  "tagline": "Every club event at Quillfield High, in one place.",
+  "one": "event",
+  "many": "events",
+  "saved_list": "my plans",
+  "my_saved_list": "my plans",
+  "your_saved_list": "your plans",
+  "number_label": "open spots",
+  "number_label_one": "open spot",
+  "categories": [
+    "Meeting",
+    "Practice",
+    "Fundraiser",
+    "Trip"
+  ],
+  "accent": "#1F7A4D",
+  "surface": "#F3FAF6",
+  "option_name": "Club Hub",
+  "pitch": "Every club event at a made up school in one place, with a list of the ones you plan to go to.",
+  "user": "A student who belongs to clubs",
+  "source": "Written for this course. Every name, club, place and event is made up."
+}
